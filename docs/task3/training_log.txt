@@ -1,0 +1,24 @@
+Task 3: training the digit CNN from scratch
+Epoch 1, Loss: 0.8575, Validation Loss: 0.4859, Validation Accuracy: 88.52%
+Epoch 2, Loss: 0.2171, Validation Loss: 0.2113, Validation Accuracy: 94.77%
+Epoch 3, Loss: 0.1362, Validation Loss: 0.1578, Validation Accuracy: 96.12%
+Epoch 4, Loss: 0.1076, Validation Loss: 0.1403, Validation Accuracy: 96.71%
+Epoch 5, Loss: 0.0930, Validation Loss: 0.1657, Validation Accuracy: 96.81%
+Epoch 6, Loss: 0.0819, Validation Loss: 0.1340, Validation Accuracy: 97.01%
+Epoch 7, Loss: 0.0717, Validation Loss: 0.1539, Validation Accuracy: 96.05%
+Epoch 8, Loss: 0.0673, Validation Loss: 0.1289, Validation Accuracy: 97.27%
+Epoch 9, Loss: 0.0567, Validation Loss: 0.1642, Validation Accuracy: 96.74%
+Epoch 10, Loss: 0.0580, Validation Loss: 0.1682, Validation Accuracy: 96.32%
+
+Test accuracy: 98.51%
+Confusion Matrix:
+[[140   0   0   0   0   0   0   0   0   0]
+ [  0 366   1   0   0   0   0   1   1   0]
+ [  0   0 120   2   0   0   0   0   0   0]
+ [  0   0   0  99   0   0   0   0   0   1]
+ [  0   0   0   0  75   0   0   0   0   1]
+ [  0   0   0   0   0  89   1   0   0   1]
+ [  0   0   0   0   0   1 131   0   2   0]
+ [  0   1   0   1   0   0   0 217   0   0]
+ [  0   0   0   0   1   0   1   1 165   0]
+ [  0   0   0   1   0   1   0   0   4 118]]

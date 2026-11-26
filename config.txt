@@ -1,0 +1,10 @@
+
+# Student Information
+Surname: Durkan
+GivenNames: Michael
+StudentID: 17378383
+
+# Hyperparameters for CNN training
+learning_rate: 0.001
+batch_size: 32
+num_epochs: 10
